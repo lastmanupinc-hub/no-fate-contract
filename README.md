@@ -128,3 +128,7 @@ Downstream systems must not modify, reinterpret, or extend canonical artifacts i
 
 Execution systems may be powerful.
 Authority must remain constrained.
+
+## Hosted / commercial
+
+From the same author: [Axis' Iliad](https://iliad.trustfabric.ai) turns any codebase into agent-ready artifacts (AGENTS.md, CLAUDE.md, .cursorrules, MCP configs; 152 generators). Plans: [https://iliad.trustfabric.ai/pricing](https://iliad.trustfabric.ai/pricing).
